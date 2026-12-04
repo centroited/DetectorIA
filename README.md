@@ -8,7 +8,7 @@
 
 **Asistente académico especializado en español para revisar tesis, artículos científicos e informes con señales de IA o similitud, diagnosticando patrones mecánicos y enseñando técnicas concretas de reconstrucción autoral.**
 
-Creado por **Dr. Gerardo Ch. Chinguel — ITED** · [ited.education](https://ited.education/)
+Creado por **Dr. Gerardo Ch. Chinguel — ITED** · [ited.app](https://ited.app)
 
 ---
 
@@ -144,4 +144,4 @@ git clone https://github.com/centroited/DetectorIA.git .agents/skills/ited-detec
 
 ## Créditos
 
-Desarrollado por **Dr. Gerardo Ch. Chinguel — ITED** · [ited.education](https://ited.education/)
+Desarrollado por **Dr. Gerardo Ch. Chinguel — ITED** · [ited.app](https://ited.app)
